@@ -369,68 +369,133 @@ p {
   font-size: 1.4rem;
 }
 
-@media (max-width: 768px) {
+/* iPhone XR & similar screens */
+@media (max-width: 425px) {
 
-  /* Make navbar mobile-friendly */
-  nav {
-    flex-direction: column;
-    height: auto;
-    padding: 10px 40px 10px 10px;
-  }
-
-  nav ul {
-    flex-direction: column;
-    align-items: center;
-    display: none;
-    /* Hide menu initially */
-  }
-
-  nav ul li {
-    margin: 10px 0;
-  }
-
-  .menu-toggle {
-    display: block;
-    cursor: pointer;
-    font-size: 24px;
-    color: white;
-    text-align: center;
-    padding: 10px;
-  }
-
-  /* Hero Section: Stack elements */
-  .first-section {
-    flex-direction: column;
+  /* Hero Section */
+  .hero {
+    padding: 30px 15px;
+    left: 0;
+    max-width: 100%;
     text-align: center;
   }
 
-  .first-section>div {
-    width: 90%;
+  .hero h1 {
+    font-size: 1.8rem;
+    line-height: 2.2rem;
+    margin-bottom: 8px;
   }
 
-  .right-section img {
+  .hero p {
+    font-size: 0.95rem;
+    margin: 8px 0;
+  }
+
+  .about p {
+    font-size: 0.9rem;
+    margin: 5px 0;
+  }
+
+  /* Resume Button */
+  .resume {
+    position: static;
     width: 80%;
-    margin: 0 auto;
+    max-width: 180px;
+    margin: 15px auto;
+    display: block;
+    font-size: 0.9rem;
+    padding: 8px 15px;
   }
 
   /* Social Icons */
   .wrapper {
-    flex-direction: row;
     justify-content: center;
-    gap: 1px;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+    position: static;
   }
 
-  /* Button Adjustment */
-  button {
-    width: 95%;
-    font-size: 16px;
-    padding: 10px;
+  .wrapper .icon {
+    position: static;
+    transform: none;
+    font-size: 18px;
+  }
+
+  /* Navigation */
+  nav {
+    flex-direction: column;
+    padding: 10px 15px;
+    text-align: center;
+    gap: 8px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  nav ul li a {
+    font-size: 0.9rem;
+  }
+
+  /* Project Section */
+  .projects {
+    padding: 15px;
+    max-width: 100%;
+    margin: 20px 0;
+  }
+
+  .project-cards {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .card {
+    width: 90%;
+    max-width: 320px;
+    padding: 15px;
+  }
+
+  .card img {
+    height: auto;
+  }
+
+  .card h3 {
+    font-size: 1rem;
+  }
+
+  .card p {
+    font-size: 0.85rem;
+  }
+
+  .btn-group {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .btn-group button {
+    width: 100%;
+    padding: 8px 0;
+    font-size: 0.85rem;
   }
 
   /* Footer */
-  .footer {
-    flex-direction: column;
-    text-align: center;
+  footer {
+    padding: 20px 10px;
+  }
+
+  footer .social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  footer p {
+    font-size: 0.8rem;
   }
 }
 
@@ -566,3 +631,4 @@ footer .copyright {
   text-decoration: none;
   transition: color 0.3s ease;
 }
+
